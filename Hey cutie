@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Small Message</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      max-width: 420px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+    p {
+      font-size: 18px;
+      color: #444;
+      line-height: 1.6;
+    }
+    .note {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #777;
+    }
+    a.button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 22px;
+      background: #4CAF50;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    a.button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>A small message</h1>
+
+    <p>
+      Tabiyat kharab hai toh rest kar lo.<br>
+      Kuch din ka break le lo.
+    </p>
+
+    <div class="note">
+      Reply only if you feel comfortable.
+    </div>
+
+    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSf9QoRlvOl5l1WbH2ueXCe5sGonlRJLRywGphKGY0vynhcjFA/viewform?usp=publish-editor" target="_blank">
+      Reply (Optional)
+    </a>
+  </div>
+
+</body>
+</html>
